@@ -1,0 +1,2548 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Impact Analysis — Jan–Dec 2025 (25 Events)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:#1A1A18; --muted:#5A5550; --border:#DDD8D0;
+  --page:#FAFAF8; --surface:#FFFFFF;
+  --india:#434D2C; --india-mid:#6E7A46; --india-lt:#F1F4E7;
+  --us:#4A2E3E;   --us-mid:#7A4E63;    --us-lt:#F7EEF2;
+  --global:#EFE6D0;--global-mid:#B7A377;--global-lt:#F8F3E6;--global-text:#6B5A36;
+  --gold:#8B6400; --gold-lt:#FDF0D0;
+  --pos:#1A5C2A;  --pos-lt:#E8F5EC;
+  --neg:#7A1A1A;  --neg-lt:#FBF0EE;
+  --neu:#4A4A5A;  --neu-lt:#F2F2F6;
+  --nifty:#1C4D1A;--bond:#1A2E60;--sp:#2A1A6B;
+  --gold-a:#7A5000;--silver:#4A4A4A;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#E8E4DC;color:var(--ink);font-size:15.5px;line-height:1.6;}
+.doc-wrap{max-width:980px;margin:0 auto;background:var(--surface);box-shadow:0 3px 48px rgba(0,0,0,.12);}
+
+.edit-banner{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;font-size:12.5px;letter-spacing:.3px;padding:10px 24px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;flex-wrap:wrap;}
+.tb-btn{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px;color:var(--ink);background:#F0D98C;border:none;border-radius:20px;padding:7px 16px;cursor:pointer;transition:opacity .15s;}
+.tb-btn:hover{opacity:.85;}
+.tb-btn-ghost{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.35);}
+.tb-btn-ghost:hover{color:#fff;border-color:rgba(255,255,255,.6);opacity:1;}
+#edit-status{color:rgba(255,255,255,.75);}
+[contenteditable="true"]{cursor:text;border-radius:3px;transition:background-color .12s, box-shadow .12s;outline:none;}
+[contenteditable="true"]:hover{background-color:rgba(240,217,140,.18);box-shadow:0 0 0 2px rgba(240,217,140,.35);}
+[contenteditable="true"]:focus{background-color:rgba(240,217,140,.28);box-shadow:0 0 0 2px #C9A227;}
+.edit-flash{position:fixed;bottom:22px;right:22px;background:var(--ink);color:#F0D98C;font-size:12.5px;font-weight:600;padding:9px 16px;border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;}
+.edit-flash.show{opacity:1;}
+
+.cover{background:var(--ink);padding:40px 44px 32px;position:relative;}
+.cover-tag{font-size:10px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:14px;position:relative;}
+.cover-title{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:#fff;line-height:1.1;letter-spacing:-1px;margin-bottom:12px;position:relative;}
+.cover-title em{font-style:italic;color:#F0D98C;font-weight:400}
+.cover-sub{font-size:15px;color:rgba(255,255,255,.62);font-weight:300;max-width:660px;line-height:1.6;margin-bottom:26px;position:relative;}
+.cover-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.15);padding-top:18px;position:relative;}
+.cstat{padding:0 20px 0 0;border-right:1px solid rgba(255,255,255,.12)}
+.cstat:last-child{border-right:none;padding:0 0 0 20px}
+.cstat:nth-child(2),.cstat:nth-child(3){padding:0 20px}
+.cstat-n{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px;}
+.cstat-l{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.42)}
+
+.doc-body{padding:32px 40px}
+
+.sdiv{display:flex;align-items:center;gap:14px;margin:34px 0 22px}
+.sdiv-line{flex:1;height:1px;background:var(--border)}
+.sdiv-label{font-size:9px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+
+.intro-lead{font-family:'Playfair Display',serif;font-size:21px;font-weight:400;line-height:1.4;color:var(--ink);margin-bottom:12px;}
+.intro-body{font-size:15.5px;color:var(--muted);line-height:1.65;margin-bottom:10px}
+
+.stat-callout{font-size:15px;color:var(--ink);background:var(--page);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:11px 16px;margin-top:14px;line-height:1.6;}
+
+table.summary-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--border);border-radius:8px;overflow:hidden;font-size:13.5px;}
+table.summary-table thead th{background:var(--ink);color:#fff;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:7px 10px;text-align:left;}
+table.summary-table tbody tr:nth-child(even){background:var(--page)}
+table.summary-table tbody td{padding:7px 10px;border-top:1px solid var(--border);}
+
+.legend-row{display:flex;gap:20px;flex-wrap:wrap;margin:12px 0 20px;font-size:13px;color:var(--muted);align-items:center;}
+.legend-item{display:flex;align-items:center;gap:6px;}
+.legend-dot{width:11px;height:11px;border-radius:50%;flex-shrink:0;}
+.legend-dot.us{background:var(--us)}
+.legend-dot.india{background:var(--india)}
+.legend-dot.global{background:var(--global-mid)}
+
+.an{font-weight:600;font-size:14.5px;}
+.valcell{font-weight:600;}
+.valafter{font-weight:700;}
+.pos{color:var(--pos);font-weight:700;}
+.neg{color:var(--neg);font-weight:700;}
+.neu{color:var(--neu);font-weight:700;}
+
+.timeline{position:relative;margin:22px 0;}
+.timeline::before{content:'';position:absolute;left:20px;top:8px;bottom:8px;width:2px;background:var(--border);}
+.tl-item{display:flex;gap:14px;margin-bottom:20px;position:relative;}
+.tl-item + .tl-item{page-break-before:always;break-before:page;}
+.tl-rail{width:40px;flex-shrink:0;display:flex;justify-content:center;padding-top:22px;position:relative;z-index:2;}
+.tl-dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 2px var(--ink);background:var(--ink);}
+.tl-dot.india{background:var(--india);box-shadow:0 0 0 2px var(--india);}
+.tl-dot.us{background:var(--us);box-shadow:0 0 0 2px var(--us);}
+.tl-dot.global{background:var(--global-mid);box-shadow:0 0 0 2px var(--global-mid);}
+.tl-card{flex:1;min-width:0;}
+
+.event-card{border:1px solid var(--border);border-radius:8px;overflow:hidden;page-break-inside:avoid;break-inside:avoid-page;}
+.ev-head{padding:14px 18px 13px;position:relative;}
+.ev-head.india{background:var(--india)}
+.ev-head.us{background:var(--us)}
+.ev-head.global{background:var(--global)}
+.ev-head.global .ev-num{color:rgba(26,26,24,.55);}
+.ev-head.global .ev-badge{background:rgba(26,26,24,.08);color:var(--ink);}
+.ev-head.global .ev-title{color:var(--ink);}
+.ev-head.global .em-label{color:rgba(26,26,24,.5);}
+.ev-head.global .em-value{color:rgba(26,26,24,.78);}
+.ev-head.global .em-value a{color:var(--global-text);border-bottom-color:rgba(26,26,24,.35);}
+.ev-head.global .restag.win{background:rgba(26,92,42,.12);color:var(--pos);}
+.ev-head.global .restag.loss{background:rgba(122,26,26,.12);color:var(--neg);}
+.ev-num{font-size:10.5px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.restag{font-size:10px;font-weight:700;letter-spacing:.5px;padding:2px 7px;border-radius:20px;}
+.restag.win{background:rgba(120,200,150,.22);color:#B7EBC6;}
+.restag.loss{background:rgba(230,140,130,.22);color:#F3B8B0;}
+.ev-badge{display:inline-block;background:rgba(255,255,255,.15);color:#fff;font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;padding:2px 9px;border-radius:20px;margin-bottom:7px;}
+.ev-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:#fff;line-height:1.25;margin-bottom:9px;}
+.ev-meta{display:flex;flex-wrap:wrap;gap:16px;}
+.em-label{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:2px;}
+.em-value{font-size:13.5px;color:rgba(255,255,255,.85);}
+.em-value a{color:#F0D98C;text-decoration:none;border-bottom:1px dotted rgba(240,217,140,.5);}
+
+.ev-body{padding:14px 18px 16px;background:var(--surface);}
+.ev-summary{font-size:14.5px;color:var(--muted);line-height:1.55;margin-bottom:12px;}
+
+.stage-label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;display:inline-block;padding:3px 10px;border-radius:20px;margin-bottom:7px;}
+.stage-label.stage-1{background:var(--global-text);}
+.stage-label.stage-2{background:var(--us-mid);}
+.stage-label.stage-3{background:var(--india-mid);}
+
+.bias-lead{font-size:13.5px;color:var(--muted);font-style:italic;margin-bottom:8px;line-height:1.55;}
+.bias-tag{display:inline-block;font-size:13.5px;font-weight:700;letter-spacing:.3px;padding:3px 10px;border-radius:20px;white-space:nowrap;}
+.bias-tag.bull{background:var(--pos-lt);color:var(--pos);}
+.bias-tag.bear{background:var(--neg-lt);color:var(--neg);}
+.bias-tag.neutral{background:var(--neu-lt);color:var(--neu);}
+
+.assume-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
+.assume-pill{font-size:13.5px;font-weight:600;padding:3px 9px;border-radius:20px;white-space:nowrap;}
+.assume-pill.bull{background:var(--pos-lt);color:var(--pos);}
+.assume-pill.bear{background:var(--neg-lt);color:var(--neg);}
+.assume-pill.neutral{background:var(--neu-lt);color:var(--neu);}
+
+.assume-pills{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;}
+.assume-pill{font-size:13.5px;font-weight:600;padding:3px 9px;border-radius:20px;white-space:nowrap;}
+.assume-pill.bull{background:var(--pos-lt);color:var(--pos);}
+.assume-pill.bear{background:var(--neg-lt);color:var(--neg);}
+.assume-pill.neutral{background:var(--neu-lt);color:var(--neu);}
+
+.portval-bar{display:flex;align-items:stretch;gap:0;border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:12px;background:var(--page);}
+.pv-block{flex:1;padding:8px 12px;border-right:1px solid var(--border);}
+.pv-block:last-child{border-right:none;}
+.pv-net{background:var(--gold-lt);}
+.pv-label{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:3px;}
+.pv-amt{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--ink);}
+.pv-arrow{display:flex;align-items:center;justify-content:center;padding:0 6px;color:var(--muted);font-size:16px;flex-shrink:0;}
+
+.imp-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;margin-bottom:12px;border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.imp-table thead th{background:var(--page);color:var(--muted);font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:5px 8px;text-align:center;border-bottom:1px solid var(--border);}
+.imp-table thead th:first-child{text-align:left;}
+.imp-table tbody td{padding:5px 8px;border-top:1px solid var(--border);text-align:center;}
+.imp-table tbody td:first-child{text-align:left;}
+.imp-table tbody tr:nth-child(even){background:var(--page)}
+.mp{color:var(--pos);font-weight:600;}
+.mn{color:var(--neg);font-weight:600;}
+.mf{color:var(--neu);font-weight:600;}
+.ip{color:var(--pos);font-weight:700;}
+.in{color:var(--neg);font-weight:700;}
+.iz{color:var(--neu);font-weight:600;}
+
+.mech-box{background:var(--india-lt);border-left:3px solid var(--india-mid);border-radius:0 6px 6px 0;padding:9px 13px;}
+.mech-text{font-size:14px;color:var(--ink);line-height:1.6;}
+
+.footer-note{text-align:center;padding:20px 30px 34px;color:var(--muted);font-size:12px;}
+
+@page { size: A4; margin: 14mm 12mm; }
+@media print {
+  body{background:#fff;font-size:13.5px;}
+  .edit-banner{display:none}
+  .doc-wrap{box-shadow:none;max-width:100%;}
+  .edit-flash{display:none}
+  .cover{page-break-after:avoid;}
+  .tl-item + .tl-item{page-break-before:always;break-before:page;}
+  .event-card{page-break-inside:avoid;break-inside:avoid-page;}
+}
+@media (max-width:700px){
+  .doc-body{padding:32px 20px}
+  .cover{padding:40px 24px}
+  .cover-title{font-size:32px}
+  .cover-stats{grid-template-columns:repeat(2,1fr);row-gap:20px}
+  .ev-head,.ev-body{padding:20px}
+  .tl-rail{width:32px}
+  .timeline::before{left:15px}
+  .portval-bar{flex-direction:column}
+  .pv-block{border-right:none;border-bottom:1px solid var(--border)}
+}
+</style>
+</head>
+<body id="artifacts-component-root-html">
+
+
+
+<div class="doc-wrap" id="doc-wrap">
+
+<div class="cover">
+  <div class="cover-tag">Project · News Impact Analysis</div>
+  <div class="cover-title">25 NEWS<em>.1 year 50lakh</em></div>
+  <div class="cover-sub">For each one: the assumption formed on how every asset should react, based on standard macro logic, then the actual change that happened, then the explanation for why it happened the way it did.</div>
+  <div class="cover-stats">
+    <div class="cstat"><div class="cstat-n">25</div><div class="cstat-l">Events Analysed</div></div>
+    <div class="cstat"><div class="cstat-n">17</div><div class="cstat-l">Net Positive Impact</div></div>
+    <div class="cstat"><div class="cstat-n">8</div><div class="cstat-l">Net Negative Impact</div></div>
+    <div class="cstat"><div class="cstat-n">+₹3,36,000</div><div class="cstat-l">Cumulative Isolated Impact</div></div>
+  </div>
+</div>
+
+<div class="doc-body">
+
+  <p class="intro-lead">Assumption, then reality, then the reasoning — in that order, for all 25 events.</p><p class="intro-lead"><b style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">1) Our Assumption</b><span style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">&nbsp;what standard macro logic says each asset should do, worked out before looking at the actual numbers&nbsp;</span><b style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">2) The Actual Change</b><span style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">&nbsp;what really happened to a fixed ₹50 lakh reference basket (Nifty 30% · Bonds 25% · S&amp;P 500 20% · Gold 15% · Silver 10%), measured independently for each event so the numbers are directly comparable across all 25 </span><b style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">3) What Actually Happened, and Why</b><span style="color: rgb(90, 85, 80); font-size: 15.5px; font-family: Inter, sans-serif;">&nbsp;the asset-by-asset explanation for the size and direction of each move.</span></p>
+
+  <div class="stat-callout">Across all 25 events, the isolated impact on the reference basket totals <b>+₹3,36,000</b>&nbsp;&nbsp;<b>17 events</b> were net positive for the portfolio and <b>8</b> were net negative. Largest positive impact: <b>Fed Cuts Rates for the First Time in 2025</b> (+₹52,000). Largest negative impact: <b>‘Liberation Day’&nbsp; Trump Announces Sweeping Reciprocal Tariffs</b> (−₹32,250).</div>
+
+  <div class="legend-row">
+    <div class="legend-item"><div class="legend-dot india"></div> India event</div>
+    <div class="legend-item"><div class="legend-dot us"></div> United States event</div>
+    <div class="legend-item"><div class="legend-dot global"></div> Global event</div>
+  </div>
+
+  <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">25 Events · Jan–Dec 2025&nbsp;</div><div class="sdiv-line"></div></div>
+
+  <div class="timeline">
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot us"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head us">
+      <div class="ev-num">Event 01 of 25 &nbsp;·&nbsp; Jan 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">United States</div>
+      <h3 class="ev-title">US Federal Reserve Holds Rates at 4.25–4.50%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">28–29 Jan 2025 (FOMC meeting) → 29 Jan 2025 (Powell press conference)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.federalreserve.gov/monetarypolicy.htm" target="_blank" rel="noopener">Federal Reserve Official Release</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The Fed held its policy rate steady at the very first meeting of the year, offering no hint of near-term cuts. Powell's hawkish tone disappointed markets hoping for a dovish pivot, sending a mild risk-off wave through both US and Indian assets.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard call is for Gold to rise; Nifty, S&amp;P 500 and Silver to fall; Bonds to hold roughly flat. — a mild risk-off move, since a hawkish hold with no cut signal tends to firm the dollar and dent risk appetite while lifting gold.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill neutral">Bonds —</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bear">Silver ▼</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,91,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹8,250</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−0.3%</span></td>
+          <td><span class="in">−₹4,500</span></td>
+          <td class="valcell valafter">₹14,95,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹12,50,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−0.5%</span></td>
+          <td><span class="in">−₹5,000</span></td>
+          <td class="valcell valafter">₹9,95,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹2,250</span></td>
+          <td class="valcell valafter">₹7,52,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mn">−0.2%</span></td>
+          <td><span class="in">−₹1,000</span></td>
+          <td class="valcell valafter">₹4,99,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Powell explicitly said the Fed was in no hurry to cut, pushing back on the rate-cut bets markets had built up since December. That hawkish surprise hit the S&amp;P hardest (-0.5%), since US equities had priced in some chance of an earlier cut and had to unwind that optimism. Nifty slipped a smaller -0.3%, mostly through the FII-flow channel: less prospect of near-term Fed cuts keeps the dollar firmer and US yields higher, nudging foreign money to stay in the US rather than chase emerging-market returns. Bonds were flat because the actual policy rate didn't move&nbsp; this was a guidance shock, not a rate shock, so the yield curve barely shifted. Gold ticked up +0.3% as the lingering ‘when will cuts finally come’ uncertainty bought it a small safe-haven bid, while silver, more tied to industrial demand than to rate uncertainty, drifted -0.2% with no clear catalyst of its own.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 02 of 25 &nbsp;·&nbsp; Jan 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">US Dollar Index (DXY) Strengthens to 109</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">January 2025 — DXY climbing to 109 by late January, its strongest level since 2022</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.theweek.in/news/biz-tech/2025/02/17/foreign-investors-pulled-out-99000-crore-in-2025-here-is-why-that-matters-fii-outflow-sensex-nifty-rupee-fall.html" target="_blank" rel="noopener">theweek.in — FII ₹99,000 Cr Outflow report</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">A sharply stronger dollar made emerging-market assets less attractive on a currency-adjusted basis, accelerating the FII exit from India that was already under way and pushing the rupee lower against the dollar.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">S&amp;P 500, Gold and Silver to rise; Nifty and Bonds to fall. a broad EM-outflow move, since a surging dollar makes emerging market returns less attractive next to US assets.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bear">Bonds ▼</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,98,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹2,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−1.2%</span></td>
+          <td><span class="in">−₹18,000</span></td>
+          <td class="valcell valafter">₹14,82,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mn">−0.6%</span></td>
+          <td><span class="in">−₹7,500</span></td>
+          <td class="valcell valafter">₹12,42,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹15,000</span></td>
+          <td class="valcell valafter">₹10,15,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹6,000</span></td>
+          <td class="valcell valafter">₹7,56,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹2,500</span></td>
+          <td class="valcell valafter">₹5,02,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">With the dollar index grinding up to 109&nbsp; its strongest level since 2022&nbsp; dollar-denominated returns from emerging markets suddenly looked less attractive next to safer, higher-yielding US assets. Nifty absorbed the brunt of that shift, falling -1.2% as FIIs kept pulling money out of Indian equities for a second straight month; Indian government bonds fell alongside it (-0.6%) because foreign investors were selling debt as well as equity, not simply rotating within India. The S&amp;P, on the receiving end of that same flow, rose +1.5% as the capital leaving Mumbai found its way into US markets. Gold still added +0.8%, since a stronger dollar doesn't offset the structural, currency-hedged demand from central banks diversifying reserves away from the dollar itself, and silver followed with a smaller +0.5% gain, tracking gold's move at a lower beta.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 03 of 25 &nbsp;·&nbsp; Feb 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">Union Budget 2025-26 Cuts Income Tax to Boost Consumption</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">01 February 2025 — Union Budget presented in Parliament</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.indiabudget.gov.in/" target="_blank" rel="noopener">Ministry of Finance — Union Budget 2025-26</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The Budget raised the income-tax-free threshold sharply, putting more disposable income in the hands of the middle class. Consumption linked stocks and the broader Nifty rallied on the demand-boost narrative, even as bond markets stayed calm on a fiscally disciplined deficit target.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline Nifty, Bonds and Silver to rise; Gold to fall; S&amp;P 500 to hold roughly flat. a domestic growth positive move, since a tax cut is a direct demand stimulus that should lift equities and ease yields.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,30,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹30,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.8%</span></td>
+          <td><span class="ip">+₹27,000</span></td>
+          <td class="valcell valafter">₹15,27,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹5,000</span></td>
+          <td class="valcell valafter">₹12,55,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.3%</span></td>
+          <td><span class="in">−₹2,250</span></td>
+          <td class="valcell valafter">₹7,47,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹1,000</span></td>
+          <td class="valcell valafter">₹5,01,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">The Budget's headline move&nbsp; raising the income tax free threshold well above where salaried India expected&nbsp; was read as a direct cash injection into consumer wallets, and Nifty responded immediately, up +1.8% led by consumption facing sectors. Bonds gained a smaller +0.4%: the government paired the tax cuts with a credible fiscal-deficit glide path, so instead of yields rising on fears of higher borrowing, they eased slightly on confidence that the fiscal math still worked. The S&amp;P was untouched (0.0%) since an Indian budget carries essentially no read-through for US markets. Gold slipped -0.3% as risk appetite for Indian equities rose and some money that might otherwise have parked in a safe-haven rotated into the domestic growth story instead, while silver ticked up +0.2% on the same improving consumption-demand narrative that gives industrial metals a small lift.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 04 of 25 &nbsp;·&nbsp; Feb 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">RBI Cuts Repo Rate 25bps to 6.25% — First Cut in Nearly 5 Years</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">05–07 February 2025 (MPC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2120509" target="_blank" rel="noopener">Reserve Bank of India — Monetary Policy Statement</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Under new Governor Sanjay Malhotra, the MPC delivered its first rate cut since May 2020, lowering the repo rate to 6.25%. The move was widely read as the start of an easing cycle aimed at supporting growth as inflation cooled.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Nifty, Bonds, Gold and Silver to rise; S&amp;P 500 to hold roughly flat.a domestic easing move, since a rate cut lowers borrowing costs and mechanically lifts existing bond prices.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,33,500</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹33,500</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.2%</span></td>
+          <td><span class="ip">+₹18,000</span></td>
+          <td class="valcell valafter">₹15,18,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹12,500</span></td>
+          <td class="valcell valafter">₹12,62,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹7,51,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹5,01,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">The RBI's first cut since May 2020 confirmed the market's read that new Governor Malhotra was ready to prioritise growth, and both halves of the portfolio's India exposure moved together on it: Nifty rose +1.2% as cheaper borrowing costs improve corporate earnings and consumer demand, and bonds rose +1.0% because a lower policy rate mechanically lifts the price of existing fixed-coupon bonds issued at the old, higher rate. The S&amp;P was unaffected (0.0%)&nbsp; this was a domestic Indian policy decision with no direct bearing on US markets. Gold nudged up +0.2% on the general ‘central banks turning dovish’ theme that supports the metal globally, and silver added +0.3% on the same easing-cycle optimism, plus a touch of industrial-demand support from the improving domestic growth outlook.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 05 of 25 &nbsp;·&nbsp; Mar 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">Gold Crosses $3,000/oz for the First Time Ever</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">13–15 March 2025 — domestic gold hits a record ₹86,875 per 10g on 13 Mar</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://in.tradingview.com/chart/GOLD/eEq9MR82-Gold-Analysis" target="_blank" rel="noopener">World Gold Council / TradingView — Gold Market Update</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Central-bank buying and mounting economic uncertainty pushed gold through the $3,000 mark for the first time in history, with Indian spot prices setting a matching record. This was the first of many gold milestones the year would produce.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline Bonds, Gold and Silver to rise; Nifty and S&amp;P 500 to fall. — a safe-haven-driven move, since a fresh record for gold typically pulls a sliver of capital out of equities and into metals.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,24,500</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹24,500</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−0.2%</span></td>
+          <td><span class="in">−₹3,000</span></td>
+          <td class="valcell valafter">₹14,97,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹12,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−0.4%</span></td>
+          <td><span class="in">−₹4,000</span></td>
+          <td class="valcell valafter">₹9,96,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+2.5%</span></td>
+          <td><span class="ip">+₹18,750</span></td>
+          <td class="valcell valafter">₹7,68,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+1.8%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹5,09,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Central-bank buying India, China and Russia all adding to reserves pushed gold through the symbolic $3,000 mark for the first time in history, and the ETF in the portfolio jumped +2.5% simply riding that structural bid rather than any single day's headline. Silver, which tends to trade as gold's higher-beta cousin, followed it up +1.8%. Nifty and the S&amp;P both dipped slightly (-0.2% and -0.4%) as a sliver of capital rotated out of equities and into the newly-hot precious-metals trade, and bonds gained +0.3% on the same modest safe-haven impulse that tends to accompany a gold rally of this size.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 06 of 25 &nbsp;·&nbsp; Mar 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">Nifty Extends Correction as FII Selling Continues</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">Mid-to-late March 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">NSE/BSE market data</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">With the January February outflow still working through the system, Nifty extended its correction from record highs. Domestic institutional buying cushioned some of the fall, but FIIs remained net sellers through the month.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Bonds, S&amp;P 500, Gold and Silver to rise; Nifty to fall. a risk-off move, since sustained FII selling should keep dragging Nifty down while safer assets pick up the slack.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,87,500</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹12,500</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−2.0%</span></td>
+          <td><span class="in">−₹30,000</span></td>
+          <td class="valcell valafter">₹14,70,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹6,250</span></td>
+          <td class="valcell valafter">₹12,56,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹6,000</span></td>
+          <td class="valcell valafter">₹10,06,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹7,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹5,01,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">This wasn't a single news event so much as the Jan Feb outflow finally showing up fully in index levels: FIIs stayed net sellers through March, and Nifty extended its slide -2.0% as the cumulative effect of a strong dollar and a cautious Fed caught up with valuations. Bonds actually gained +0.5% because the money leaving equities didn't all leave the country some of it rotated into the relative safety of government debt, a classic domestic flight to quality pattern. The S&amp;P rose +0.6% as it kept benefiting from the same FII money that was leaving India, and gold and silver both firmed (+0.5% and +0.3%) as global risk appetite stayed fragile through the month.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 07 of 25 &nbsp;·&nbsp; Apr 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">‘Liberation Day’ — Trump Announces Sweeping Reciprocal Tariffs</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">02 April 2025 — Executive Order 14257 signed in the White House Rose Garden</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://en.wikipedia.org/wiki/Liberation_Day_tariffs" target="_blank" rel="noopener">Wikipedia — Liberation Day tariffs</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Trump declared the US trade deficit a national emergency and imposed a 10% baseline tariff on all imports plus steep country-specific rates (26% on Indian goods), triggering the sharpest global equity sell-off since the pandemic.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Bonds, Gold and Silver to rise Nifty and S&amp;P 500 to fall. a sharp global risk-off move, since a sweeping tariff shock threatens growth and earnings everywhere at once.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,67,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹32,250</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−1.5%</span></td>
+          <td><span class="in">−₹22,500</span></td>
+          <td class="valcell valafter">₹14,77,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹5,000</span></td>
+          <td class="valcell valafter">₹12,55,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−3.0%</span></td>
+          <td><span class="in">−₹30,000</span></td>
+          <td class="valcell valafter">₹9,70,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹11,250</span></td>
+          <td class="valcell valafter">₹7,61,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹4,000</span></td>
+          <td class="valcell valafter">₹5,04,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Trump's Rose Garden announcement of a 10% blanket tariff plus steep country-specific rates (26% on India) was the single sharpest shock of the year, and markets everywhere sold off together: the S&amp;P, as the tariff's country of origin and the market most exposed to the immediate earnings hit, fell hardest at -3.0%, while Nifty fell -1.5% on fears that Indian exporters would be squeezed by the new 26% rate. Bonds rose +0.4% as investors piled into safety on the growth-scare angle, and gold jumped +1.5% as the single biggest safe-haven beneficiary of the day, with silver adding +0.8% in sympathy but capturing less of the pure fear premium that gold absorbed.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 08 of 25 &nbsp;·&nbsp; Apr 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">RBI Cuts Repo Rate 25bps to 6.00%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">07–09 April 2025 (MPC meeting, first of FY26)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2120509" target="_blank" rel="noopener">RBI — 54th MPC Meeting Statement</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Days after the tariff shock, the RBI delivered a second straight cut, explicitly citing resurfacing trade tensions, falling crude prices and softening global bond yields as reasons to keep supporting domestic growth.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and Silver to rise; Gold to fall; S&amp;P 500 to hold roughly flat. a domestic easing move, working through the same cheaper borrowing costs channel as the cut before it.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,19,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹19,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹12,000</span></td>
+          <td class="valcell valafter">₹15,12,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.7%</span></td>
+          <td><span class="ip">+₹8,750</span></td>
+          <td class="valcell valafter">₹12,58,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.2%</span></td>
+          <td><span class="in">−₹1,500</span></td>
+          <td class="valcell valafter">₹7,48,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹500</span></td>
+          <td class="valcell valafter">₹5,00,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Just days after the tariff shock, the RBI cut again, explicitly citing falling crude prices and softening global yields as room to keep supporting growth even as trade tensions escalated. Nifty rose +0.8% and bonds gained +0.7% on the straightforward rate-cut mechanics cheaper money supporting equity valuations and lifting the price of existing bonds while the S&amp;P was unmoved (0.0%) since this was purely a domestic Indian decision. Gold slipped -0.2% as some of the tariff-driven fear from a week earlier eased, and silver added a small +0.1% with no strong catalyst of its own.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 09 of 25 &nbsp;·&nbsp; Apr 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">White House Pauses Tariff Escalation for 90 Days</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">09 April 2025 — higher country-specific rates suspended; 10% baseline retained</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.ntu.org/publications/detail/liberation-day-tariff-timeline" target="_blank" rel="noopener">National Taxpayers Union — Liberation Day Tariff Timeline</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Facing the steepest market rout since Covid, the administration paused the higher country-specific tariffs for 90 days to allow negotiation, sparking one of the sharpest single-week rebounds of the year across global equities.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty and S&amp;P 500 to rise Bonds, Gold and Silver to fall. a sharp relief-rally move, since removing (even temporarily) the year's biggest tail risk should unwind the prior flight to safety.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bear">Bonds ▼</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bear">Silver ▼</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,33,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹33,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹22,500</span></td>
+          <td class="valcell valafter">₹15,22,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mn">−0.3%</span></td>
+          <td><span class="in">−₹3,750</span></td>
+          <td class="valcell valafter">₹12,46,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+2.5%</span></td>
+          <td><span class="ip">+₹25,000</span></td>
+          <td class="valcell valafter">₹10,25,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−1.0%</span></td>
+          <td><span class="in">−₹7,500</span></td>
+          <td class="valcell valafter">₹7,42,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mn">−0.5%</span></td>
+          <td><span class="in">−₹2,500</span></td>
+          <td class="valcell valafter">₹4,97,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Facing the worst market rout since Covid, the White House paused the higher country-specific tariffs for 90 days, and the relief rally was sharp: the S&amp;P surged +2.5% as the single biggest tail risk of the year an open ended trade war&nbsp; was pulled off the table, at least temporarily, and Nifty rose +1.5% on the same relief plus the direct benefit of no longer facing the 26% rate immediately. Bonds fell -0.3% as money that had rushed into safety a week earlier rotated back into risk assets, and gold gave back -1.0% of its tariff-day gain as the fear premium unwound, with silver falling a smaller -0.5% alongside it.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 10 of 25 &nbsp;·&nbsp; May 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">India-Pakistan Border Tensions Escalate Sharply</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">07–10 May 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Reuters / wire coverage</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">A sharp escalation in tensions along the India-Pakistan border unsettled Indian markets for several sessions, with defence and safe-haven trades in focus before the situation de-escalated. The portfolio felt this mainly through Nifty weakness and a gold bid.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Bonds, S&amp;P 500, Gold and Silver to rise Nifty to fall. a domestic risk-off move, since a border-tension spike is a largely India specific shock with limited read through abroad.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,01,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹1,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−1.0%</span></td>
+          <td><span class="in">−₹15,000</span></td>
+          <td class="valcell valafter">₹14,85,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹12,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹2,000</span></td>
+          <td class="valcell valafter">₹10,02,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.2%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹7,59,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹2,000</span></td>
+          <td class="valcell valafter">₹5,02,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A sharp escalation along the India Pakistan border was a largely domestic shock with almost no read-through to US markets, which is why the S&amp;P barely moved (+0.2%) while Nifty fell -1.0% on the direct geopolitical risk to Indian assets and the rupee. Gold, India's traditional crisis hedge, picked up a clear +1.2% bid almost immediately as domestic and regional investors sought safety, with silver following at a smaller +0.4%. Bonds gained +0.3% as some of the money leaving Nifty rotated into the relative safety of government debt rather than leaving India altogether.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 11 of 25 &nbsp;·&nbsp; May 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">US and China Reach Trade Truce in Geneva</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">12 May 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Wire coverage of Geneva trade talks</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">US and Chinese officials agreed to sharply roll back the tit-for-tat tariffs both sides had imposed since April, at least temporarily. Global risk sentiment improved immediately, with the S&amp;P leading gains and gold pulling back on reduced fear.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty and S&amp;P 500 to rise; Bonds, Gold and Silver to fall.&nbsp; a global relief rally move, since a US China truce removes a major overhang on global growth and trade.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bear">Bonds ▼</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bear">Silver ▼</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,16,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹16,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹15,000</span></td>
+          <td class="valcell valafter">₹15,15,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mn">−0.3%</span></td>
+          <td><span class="in">−₹3,750</span></td>
+          <td class="valcell valafter">₹12,46,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+2.0%</span></td>
+          <td><span class="ip">+₹20,000</span></td>
+          <td class="valcell valafter">₹10,20,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−1.5%</span></td>
+          <td><span class="in">−₹11,250</span></td>
+          <td class="valcell valafter">₹7,38,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mn">−0.8%</span></td>
+          <td><span class="in">−₹4,000</span></td>
+          <td class="valcell valafter">₹4,96,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A weekend of talks in Geneva produced a real, if temporary, rollback of the tit-for-tat tariffs the US and China had layered on each other since April, and global risk sentiment reacted immediately: the S&amp;P led the move at +2.0% as the truce lifted the single biggest overhang on global growth, and Nifty gained +1.0% riding the same improved global mood even though the deal itself didn't directly involve India. Bonds slipped -0.3% as capital rotated out of safety and into risk assets, and gold fell -1.5% its sharpest drop of the year to that point as the trade war fear premium it had been pricing in for weeks unwound in one go, with silver following it down -0.8%.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 12 of 25 &nbsp;·&nbsp; Jun 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">RBI Cuts Repo Rate 25bps to 5.75%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">04–06 June 2025 (MPC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India — Monetary Policy Statement</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The RBI delivered its third straight cut of the year, continuing to prioritise growth support as inflation stayed within target and the tariff-related global slowdown risk lingered.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and Silver to rise Gold to fall; S&amp;P 500 to hold roughly flat. a domestic easing move, following the same well-anticipated rate cut mechanics as the cuts before it.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,16,250</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹16,250</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹15,09,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹12,57,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.1%</span></td>
+          <td><span class="in">−₹750</span></td>
+          <td class="valcell valafter">₹7,49,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹500</span></td>
+          <td class="valcell valafter">₹5,00,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A third straight RBI cut confirmed what the market had already started pricing in a sustained, multi-meeting easing cycle so the reaction was smaller than earlier cuts even though the direction was identical: Nifty added +0.6% and bonds +0.6% on the same lower discount-rate mechanics as February and April, while the S&amp;P (0.0%) and gold (-0.1%) stayed essentially flat since this was purely domestic policy already well anticipated by markets. Silver ticked up +0.1% with no independent catalyst of its own.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 13 of 25 &nbsp;·&nbsp; Jun 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">Middle East Conflict Escalates, Brent Crude Spikes</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">Mid-June 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Wire coverage of Middle East tensions</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">A sharp escalation in Middle East hostilities sent Brent crude sharply higher on fears of supply disruption through the Strait of Hormuz, denting equities in oil-importing economies like India and lifting gold as a hedge.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Gold and Silver to rise; Nifty, Bonds and S&amp;P 500 to fall. a mixed risk off move, since an oil supply scare hurts oil-importing economies most while boosting safe haven demand.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bear">Bonds ▼</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,95,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹5,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−0.8%</span></td>
+          <td><span class="in">−₹12,000</span></td>
+          <td class="valcell valafter">₹14,88,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mn">−0.4%</span></td>
+          <td><span class="in">−₹5,000</span></td>
+          <td class="valcell valafter">₹12,45,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−0.6%</span></td>
+          <td><span class="in">−₹6,000</span></td>
+          <td class="valcell valafter">₹9,94,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.8%</span></td>
+          <td><span class="ip">+₹13,500</span></td>
+          <td class="valcell valafter">₹7,63,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.9%</span></td>
+          <td><span class="ip">+₹4,500</span></td>
+          <td class="valcell valafter">₹5,04,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A sharp escalation in Middle East hostilities sent Brent crude sharply higher on fears the Strait of Hormuz could be disrupted, and the impact split cleanly along which economies import oil and which don't: Nifty fell -0.8% as India, a large net oil importer, faces a direct hit to its import bill and inflation outlook whenever crude spikes, while the S&amp;P fell a smaller -0.6% since the US is far less exposed to oil-price shocks than it once was. Bonds actually fell -0.4% because the inflation angle of an oil spike (bad for bond prices) outweighed the safe-haven angle (good for bond prices) on this occasion. Gold, the classic geopolitical hedge, rose +1.8% and silver +0.9%, both benefiting from the same flight-to-safety impulse.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 14 of 25 &nbsp;·&nbsp; Jul 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">Tariff Deadline Extended From July 9 to August 1</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">08–09 July 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.newsonair.gov.in/us-extends-reciprocal-tariff-suspension-period-from-july-9-to-august-1" target="_blank" rel="noopener">Wire / government coverage of tariff extension</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">With most trading partners, including India, still negotiating, the White House pushed the reciprocal-tariff deadline out by three weeks. Markets treated the extension as a mild positive more time to negotiate is better than none.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and S&amp;P 500 to rise; Gold and Silver to fall. a mild relief move, since more time to negotiate reads as marginally better than a hard deadline.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bear">Silver ▼</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,12,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹12,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹15,07,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹1,250</span></td>
+          <td class="valcell valafter">₹12,51,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹8,000</span></td>
+          <td class="valcell valafter">₹10,08,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.4%</span></td>
+          <td><span class="in">−₹3,000</span></td>
+          <td class="valcell valafter">₹7,47,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mn">−0.2%</span></td>
+          <td><span class="in">−₹1,000</span></td>
+          <td class="valcell valafter">₹4,99,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">With most trading partners including India still negotiating, the White House pushed the reciprocal tariff deadline from July 9 to August 1, and markets treated the extra three weeks as a small, unambiguous positive rather than fresh uncertainty: the S&amp;P rose +0.8% and Nifty +0.5% on the ‘more time to strike a deal is better than none’ read, bonds ticked up +0.1%, and gold eased -0.4% with silver following at -0.2% as the modest fear premium built up ahead of the original deadline came off.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 15 of 25 &nbsp;·&nbsp; Jul 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">Trump Announces 25% Tariff on All Indian Goods</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">31 July 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Reuters — India-US tariff timeline</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">With no deal reached by the deadline, Trump announced a fresh 25% tariff specifically on Indian goods, citing India's continued purchases of Russian oil, and warned of further penalties. Indian export-linked stocks led the market lower.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Bonds, S&amp;P 500, Gold and Silver to rise; Nifty to fall. an India specific risk off move, since a country tariff hits Indian exporters directly with little read through to the US.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,84,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹15,250</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−1.8%</span></td>
+          <td><span class="in">−₹27,000</span></td>
+          <td class="valcell valafter">₹14,73,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹12,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹2,000</span></td>
+          <td class="valcell valafter">₹10,02,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹4,500</span></td>
+          <td class="valcell valafter">₹7,54,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹5,01,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">With no deal reached by the new deadline, Trump announced a fresh 25% tariff specifically targeting Indian goods over India's continued purchases of Russian oil a country specific shock that Nifty absorbed almost entirely, falling -1.8% as export-heavy sectors such as IT, textiles and pharma priced in the direct margin hit. The S&amp;P was barely affected (+0.2%) since the US is the party imposing the tariff, not absorbing it, and bonds gained a modest +0.3% on the general uncertainty. Gold rose +0.6% and silver +0.3% as Indian investors in particular sought a hedge against the further rupee weakness that a country-specific tariff typically brings.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 16 of 25 &nbsp;·&nbsp; Aug 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">RBI Cuts Repo Rate 25bps to 5.50%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">05–07 August 2025 (MPC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India — Monetary Policy Statement</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The RBI's fourth cut of the year took the cumulative reduction since February to a full 100 basis points, as the central bank leaned further into growth support against the backdrop of escalating US tariff pressure.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and Silver to rise Gold to fall; S&amp;P 500 to hold roughly flat. a domestic easing move, extending the same rate-cut logic already priced in by markets.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,17,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹17,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.7%</span></td>
+          <td><span class="ip">+₹10,500</span></td>
+          <td class="valcell valafter">₹15,10,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹12,57,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.1%</span></td>
+          <td><span class="in">−₹750</span></td>
+          <td class="valcell valafter">₹7,49,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹500</span></td>
+          <td class="valcell valafter">₹5,00,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A fourth cut in six months took the RBI's cumulative reduction since February to a full 100 basis points, and while the direction was exactly what markets expected by now, it still delivered a genuine if smaller lift: Nifty rose +0.7% and bonds +0.6% on the same discount-rate mechanics as every prior cut this year, while the S&amp;P (0.0%) and gold (-0.1%) stayed essentially flat since domestic Indian monetary policy has no direct channel into either. Silver ticked up +0.1% with no independent driver of its own.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 17 of 25 &nbsp;·&nbsp; Aug 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">US Doubles Tariffs on India to 50% — Highest Among US Trade Partners</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">07 August 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Reuters — India-US tariff timeline</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The US raised tariffs on Indian goods to 50%, the steepest rate imposed on any major US trading partner, again citing India's Russian oil purchases. The move hit export-oriented sectors hard and unsettled the rupee.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Bonds, S&amp;P 500, Gold and Silver to rise; Nifty to fall. a sharp India specific risk off move, since the steepest tariff of the year threatens exporters and the rupee directly.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,78,500</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹21,500</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−2.2%</span></td>
+          <td><span class="in">−₹33,000</span></td>
+          <td class="valcell valafter">₹14,67,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹2,500</span></td>
+          <td class="valcell valafter">₹12,52,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹1,000</span></td>
+          <td class="valcell valafter">₹10,01,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹6,000</span></td>
+          <td class="valcell valafter">₹7,56,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹2,000</span></td>
+          <td class="valcell valafter">₹5,02,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">The US doubling tariffs on India to 50% the steepest rate imposed on any major US trading partner was as India specific a shock as the year produced, and Nifty absorbed nearly all of the damage, falling -2.2% as export-oriented sectors faced a genuinely punitive cost structure and the rupee came under renewed pressure. The S&amp;P moved barely at all (+0.1%) since, again, the US is imposing this tariff rather than bearing its cost, and bonds added a small +0.2% on general risk-aversion. Gold rose +0.8% as domestic investors specifically sought a hedge against further currency weakness, with silver adding +0.4% alongside it.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot us"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head us">
+      <div class="ev-num">Event 18 of 25 &nbsp;·&nbsp; Sep 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">United States</div>
+      <h3 class="ev-title">Fed Cuts Rates for the First Time in 2025</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">16–17 September 2025 (FOMC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20250917.htm" target="_blank" rel="noopener">Federal Reserve — FOMC Minutes, September 2025</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">After holding steady all year while assessing the tariff impact, the Fed cut rates 25bps as labour-market data softened, kicking off what would become three consecutive cuts to close out the year.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds, S&amp;P 500, Gold and Silver to rise. a broad risk on move, since a first Fed cut is an unambiguously dovish global signal for risk assets and metals alike.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,52,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹52,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹15,000</span></td>
+          <td class="valcell valafter">₹15,15,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹10,000</span></td>
+          <td class="valcell valafter">₹12,60,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+1.2%</span></td>
+          <td><span class="ip">+₹12,000</span></td>
+          <td class="valcell valafter">₹10,12,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹7,57,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹5,07,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">After holding steady all year while it assessed the tariff impact on inflation, the Fed's first cut of 2025 landed as an unambiguously dovish signal, and every asset in the portfolio moved in the same direction: Nifty gained +1.0%, the S&amp;P +1.2% and bonds +0.8% on the straightforward global ‘lower rates lift risk assets and existing bonds logic. Gold and silver moved even more than equities +1.0% and +1.5% respectively because a Fed cut typically comes with a weaker dollar, and dollar priced commodities like precious metals get a mechanical lift on top of their usual safe-haven appeal whenever the dollar softens.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 19 of 25 &nbsp;·&nbsp; Sep 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">India Rolls Out Major GST Reform, Lowering Cost of Daily Goods</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">September 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://prsindia.org/policy/monthly-policy-review/october-2025" target="_blank" rel="noopener">PRS India — Monthly Policy Review, October 2025</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">A sweeping GST rate rationalisation lowered the tax on a wide range of daily commodities just ahead of the festive season, easing the inflation outlook and giving consumption-linked stocks a fresh lift.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and Silver to rise Gold to fall; S&amp;P 500 to hold roughly flat. a domestic growth-positive move, since lower GST is a direct consumption stimulus like the Budget tax cut.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,27,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹27,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹22,500</span></td>
+          <td class="valcell valafter">₹15,22,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹5,000</span></td>
+          <td class="valcell valafter">₹12,55,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.2%</span></td>
+          <td><span class="in">−₹1,500</span></td>
+          <td class="valcell valafter">₹7,48,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹1,000</span></td>
+          <td class="valcell valafter">₹5,01,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A sweeping rationalisation of GST rates lowered the tax on a wide range of daily use goods just ahead of the festive season, working exactly like the Budget's tax cut earlier in the year: a direct, broad-based demand stimulus that Nifty priced in fastest, rising +1.5% on the improved consumption outlook. Bonds gained +0.4% as the same reform that boosts demand also cools the inflation outlook slightly by lowering embedded taxes in the price of goods, which is generally supportive for fixed income. The S&amp;P was unaffected (0.0%) as a purely domestic Indian tax reform carries no read-through to the US, and gold slipped -0.2% with silver adding +0.2% as risk appetite for Indian consumption stocks nudged a sliver of capital away from the metals trade.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 20 of 25 &nbsp;·&nbsp; Oct 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">RBI Holds Rate at 5.50%, Upgrades GDP Growth to 6.8%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">29 September – 01 October 2025 (MPC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://prsindia.org/policy/monthly-policy-review/october-2025" target="_blank" rel="noopener">PRS India — Monthly Policy Review, October 2025</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">After four straight cuts, the MPC paused at 5.50% and, notably, raised its FY26 GDP growth forecast from 6.5% to 6.8% on the back of the GST reform and cooling inflation. Markets read the upgrade as more bullish than the pause was bearish.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds and Silver to rise Gold to fall S&amp;P 500 to hold roughly flat. a mildly positive move, since an upgraded growth forecast can outweigh the disappointment of a paused cut.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bear">Gold ▼</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,15,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹15,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.9%</span></td>
+          <td><span class="ip">+₹13,500</span></td>
+          <td class="valcell valafter">₹15,13,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹2,500</span></td>
+          <td class="valcell valafter">₹12,52,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mn">−0.1%</span></td>
+          <td><span class="in">−₹750</span></td>
+          <td class="valcell valafter">₹7,49,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹500</span></td>
+          <td class="valcell valafter">₹5,00,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">After four straight cuts, the MPC paused at 5.50% a decision that could easily have disappointed markets&nbsp; but paired it with an unusually bullish upgrade to its FY26 GDP growth forecast, from 6.5% to 6.8%, on the back of the GST reform and cooling inflation. The net read was positive: Nifty rose +0.9% as the growth upgrade outweighed the lack of a further cut, and bonds gained a small +0.2% since a hold, even a well-flagged one, is marginally less bond-friendly than another cut would have been. The S&amp;P (0.0%) and gold (-0.1%) were essentially untouched by a purely domestic Indian policy call, and silver added +0.1% with no clear driver of its own.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot us"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head us">
+      <div class="ev-num">Event 21 of 25 &nbsp;·&nbsp; Oct 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">United States</div>
+      <h3 class="ev-title">Fed Cuts Rates Again, to 3.75–4.00%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">28–29 October 2025 (FOMC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.cnbc.com/2025/10/29/fed-rate-decision-october-2025.html" target="_blank" rel="noopener">CNBC — Fed rate decision, October 2025</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The Fed delivered its second straight cut, though Powell cast doubt on a December follow-up, tempering what might otherwise have been a stronger market reaction.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds, S&amp;P 500, Gold and Silver to rise. a milder risk-on move, since a second cut extends the easing theme but hedged guidance caps enthusiasm.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,35,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹35,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹15,07,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹6,250</span></td>
+          <td class="valcell valafter">₹12,56,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+0.8%</span></td>
+          <td><span class="ip">+₹8,000</span></td>
+          <td class="valcell valafter">₹10,08,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.2%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹7,59,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹5,000</span></td>
+          <td class="valcell valafter">₹5,05,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">The Fed's second straight cut extended the same easing cycle logic that had lifted every asset in September, but Powell's hedged comments about a December follow up capped the market's enthusiasm this time, producing a smaller, more measured move than the first cut had: Nifty added +0.5%, the S&amp;P +0.8% and bonds +0.5% on the familiar lower-rate mechanics. Gold and silver again outpaced equities&nbsp; +1.2% and +1.0% on the same weaker-dollar tailwind that has consistently amplified precious-metal moves around every Fed decision this year.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot us"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head us">
+      <div class="ev-num">Event 22 of 25 &nbsp;·&nbsp; Nov 2025 &nbsp;·&nbsp; <span class="restag loss">NET NEGATIVE</span></div>
+      <div class="ev-badge">United States</div>
+      <h3 class="ev-title">Delayed Data From Government Shutdown Weighs on Markets</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">Early November 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">Federal Reserve / congressional coverage of the shutdown's data impact</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">A US government shutdown delayed key economic releases, leaving investors flying partly blind on the labour market just as the Fed weighed its December decision. The resulting uncertainty produced a mild, broad risk-off tone.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Bonds, Gold and Silver to rise Nifty and S&amp;P 500 to fall. a mild risk off move, since missing data breeds general caution rather than a sharp directional call.</p>
+      <div class="assume-pills"><span class="assume-pill bear">Nifty ▼</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹49,97,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt neg">−₹3,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mn">−0.4%</span></td>
+          <td><span class="in">−₹6,000</span></td>
+          <td class="valcell valafter">₹14,94,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹12,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−0.6%</span></td>
+          <td><span class="in">−₹6,000</span></td>
+          <td class="valcell valafter">₹9,94,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.5%</span></td>
+          <td><span class="ip">+₹3,750</span></td>
+          <td class="valcell valafter">₹7,53,750</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.3%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹5,01,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">A US government shutdown delayed the release of key labour market data just as the Fed was weighing its December decision, and the effect was less about any specific number and more about the uncertainty of not having one: with investors partly flying blind, a small, broad dose of caution spread across risk assets rather than any sharp directional call. Nifty fell -0.4% and the S&amp;P -0.6% on that generalised uncertainty, bonds gained +0.3% on a modest safe-haven bid, and gold rose +0.5% with silver adding +0.3% as investors hedged against whatever the missing data might eventually reveal.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot india"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head india">
+      <div class="ev-num">Event 23 of 25 &nbsp;·&nbsp; Nov 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">India</div>
+      <h3 class="ev-title">Diwali Samvat 2082 Muhurat Trading Rally</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">Mid-November 2025 — Muhurat trading session</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value">NSE/BSE market data</div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">India's traditional one-hour Diwali Muhurat trading session opened the new Samvat year on a firmly positive note, extending into the following sessions on festive-season consumption optimism.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Gold and Silver to rise Bonds and S&amp;P 500 to hold roughly flat. a sentiment-driven domestic rally, since Muhurat trading reflects festive optimism with no real external catalyst.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill neutral">Bonds —</span><span class="assume-pill neutral">S&amp;P 500 —</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,23,000</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹23,000</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+1.3%</span></td>
+          <td><span class="ip">+₹19,500</span></td>
+          <td class="valcell valafter">₹15,19,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹12,50,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mf">Flat</span></td>
+          <td><span class="iz">₹0</span></td>
+          <td class="valcell valafter">₹10,00,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹1,500</span></td>
+          <td class="valcell valafter">₹7,51,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+0.4%</span></td>
+          <td><span class="ip">+₹2,000</span></td>
+          <td class="valcell valafter">₹5,02,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">India's traditional one-hour Diwali Muhurat trading session opened the new Samvat year on a firmly positive note, and Nifty carried that festive-season optimism into the following sessions too, rising +1.3% on light, mostly one directional volumes rather than any single hard catalyst. Bonds and the S&amp;P were essentially flat (0.0% each) since Muhurat trading is a sentiment driven Indian equity phenomenon with no meaningful read-through elsewhere, while gold added +0.2% and silver +0.4% on the same seasonal festive-demand pickup that typically accompanies Diwali in India.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot us"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head us">
+      <div class="ev-num">Event 24 of 25 &nbsp;·&nbsp; Dec 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">United States</div>
+      <h3 class="ev-title">Fed Cuts Rates a Third Consecutive Time, to 3.50–3.75%</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">09–10 December 2025 (FOMC meeting)</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://www.chase.com/personal/investments/learning-and-insights/article/fed-meeting-december-2025" target="_blank" rel="noopener">Chase / Al Jazeera — December 2025 Fed Meeting coverage</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">The Fed closed out the year with its third straight cut, bringing the total 2025 reduction to 75 basis points, citing continued softness in job growth even as inflation stayed somewhat elevated.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds, S&amp;P 500, Gold and Silver to rise. a broad risk-on move, extending the same lower-rate logic that has driven every Fed decision this year.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bull">S&amp;P 500 ▲</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,46,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹46,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹15,09,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.6%</span></td>
+          <td><span class="ip">+₹7,500</span></td>
+          <td class="valcell valafter">₹12,57,500</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mp">+1.0%</span></td>
+          <td><span class="ip">+₹10,000</span></td>
+          <td class="valcell valafter">₹10,10,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+1.5%</span></td>
+          <td><span class="ip">+₹11,250</span></td>
+          <td class="valcell valafter">₹7,61,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+1.8%</span></td>
+          <td><span class="ip">+₹9,000</span></td>
+          <td class="valcell valafter">₹5,09,000</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">The Fed's third consecutive cut closed out a year that had taken its cumulative 2025 reduction to 75 basis points, and by this point the easing cycle both the Fed's and the RBI's had become the dominant theme running through nearly every asset in the portfolio: Nifty rose +0.6%, the S&amp;P +1.0% and bonds +0.6% on the now-familiar lower rate logic, while gold and silver extended their strongest run of the year, up +1.5% and +1.8% respectively, as a third straight cut confirmed the weaker-dollar backdrop that had been amplifying precious-metal gains since September.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-rail">
+    <div class="tl-dot global"></div>
+  </div>
+  <div class="tl-card event-card">
+    <div class="ev-head global">
+      <div class="ev-num">Event 25 of 25 &nbsp;·&nbsp; Dec 2025 &nbsp;·&nbsp; <span class="restag win">NET POSITIVE</span></div>
+      <div class="ev-badge">Global</div>
+      <h3 class="ev-title">Gold Closes the Year Near Its 2025 Peak of $4,550/oz</h3>
+      <div class="ev-meta">
+        <div class="em-item"><div class="em-label">Date</div><div class="em-value">22–26 December 2025</div></div>
+        <div class="em-item"><div class="em-label">Source</div><div class="em-value"><a href="https://investingnews.com/daily/resource-investing/precious-metals-investing/gold-investing/gold-price-update/" target="_blank" rel="noopener">Investing News Network — Gold Price 2025 Year-End Review</a></div></div>
+      </div>
+    </div>
+    <div class="ev-body">
+      <p class="ev-summary">Gold capped its best year since 1979 with a final push past $4,400 to a 2025 peak near $4,550/oz, driven by continued central-bank buying, a softer dollar after three Fed cuts, and safe-haven demand heading into year-end.</p>
+
+      <div class="stage-label stage-1">1 &nbsp;·&nbsp; Assumption</div>
+      <p class="bias-lead">Reading this headline before the numbers came in, the standard macro playbook called for Nifty, Bonds, Gold and Silver to rise; S&amp;P 500 to fall. a commodities-led move, since continued central bank buying and a softer post cut dollar keep pushing metals higher.</p>
+      <div class="assume-pills"><span class="assume-pill bull">Nifty ▲</span><span class="assume-pill bull">Bonds ▲</span><span class="assume-pill bear">S&amp;P 500 ▼</span><span class="assume-pill bull">Gold ▲</span><span class="assume-pill bull">Silver ▲</span></div>
+
+      <div class="stage-label stage-2">2 &nbsp;·&nbsp; Actual Change</div>
+      <div class="portval-bar">
+        <div class="pv-block">
+          <div class="pv-label">Before</div>
+          <div class="pv-amt">₹50,00,000</div>
+        </div>
+        <div class="pv-arrow">→</div>
+        <div class="pv-block">
+          <div class="pv-label">After</div>
+          <div class="pv-amt">₹50,28,750</div>
+        </div>
+        <div class="pv-block pv-net">
+          <div class="pv-label">Net Impact</div>
+          <div class="pv-amt pos">+₹28,750</div>
+        </div>
+      </div>
+      <table class="imp-table">
+        <thead><tr><th style="text-align:left">Asset</th><th>Before</th><th>Move</th><th>Impact</th><th>After</th></tr></thead>
+        <tbody>
+        <tr>
+          <td><span class="an" style="color:var(--nifty)">Nifty 50 ETF</span></td>
+          <td class="valcell">₹15,00,000</td>
+          <td><span class="mp">+0.2%</span></td>
+          <td><span class="ip">+₹3,000</span></td>
+          <td class="valcell valafter">₹15,03,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--bond)">Govt Bond (G-Sec 10yr)</span></td>
+          <td class="valcell">₹12,50,000</td>
+          <td><span class="mp">+0.1%</span></td>
+          <td><span class="ip">+₹1,250</span></td>
+          <td class="valcell valafter">₹12,51,250</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--sp)">S&amp;P 500 ETF (in ₹)</span></td>
+          <td class="valcell">₹10,00,000</td>
+          <td><span class="mn">−0.3%</span></td>
+          <td><span class="in">−₹3,000</span></td>
+          <td class="valcell valafter">₹9,97,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--gold-a)">Gold ETF</span></td>
+          <td class="valcell">₹7,50,000</td>
+          <td><span class="mp">+2.0%</span></td>
+          <td><span class="ip">+₹15,000</span></td>
+          <td class="valcell valafter">₹7,65,000</td>
+        </tr>
+        <tr>
+          <td><span class="an" style="color:var(--silver)">Silver ETF</span></td>
+          <td class="valcell">₹5,00,000</td>
+          <td><span class="mp">+2.5%</span></td>
+          <td><span class="ip">+₹12,500</span></td>
+          <td class="valcell valafter">₹5,12,500</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <div class="stage-label stage-3">3 &nbsp;·&nbsp; Why It Happened</div>
+      <div class="mech-box">
+        <p class="mech-text">Gold capped its best year since 1979 with a final push past $4,400 to a 2025 peak near $4,550/oz, driven by the same three forces that had defined its year: continued central bank buying, a softer dollar following the December Fed cut, and year-end safe-haven positioning. The gold ETF in the portfolio gained +2.0% on that final leg, and silver which tracks gold's direction but with less central-bank-driven demand of its own typically amplifies late stage rallies like this one, adding +2.5%. Nifty and bonds were only marginally affected (+0.2% and +0.1%) by what is fundamentally a global commodities story, and the S&amp;P dipped -0.3% as some year-end profit-taking rotated capital toward the still rallying metals trade.</p>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">All 25 Events&nbsp; Net Isolated Impact</div><div class="sdiv-line"></div></div>
+
+  <table class="summary-table">
+    <thead><tr><th>#</th><th>Month</th><th>Event</th><th>Net Impact</th></tr></thead>
+    <tbody>
+        <tr>
+          <td>01</td>
+          <td>Jan</td>
+          <td>US Federal Reserve Holds Rates at 4.25–4.50%</td>
+          <td class="neg">−₹8,250</td>
+        </tr>
+        <tr>
+          <td>02</td>
+          <td>Jan</td>
+          <td>US Dollar Index (DXY) Strengthens to 109</td>
+          <td class="neg">−₹2,000</td>
+        </tr>
+        <tr>
+          <td>03</td>
+          <td>Feb</td>
+          <td>Union Budget 2025-26 Cuts Income Tax to Boost Consumption</td>
+          <td class="pos">+₹30,750</td>
+        </tr>
+        <tr>
+          <td>04</td>
+          <td>Feb</td>
+          <td>RBI Cuts Repo Rate 25bps to 6.25%&nbsp; First Cut in Nearly 5 Years</td>
+          <td class="pos">+₹33,500</td>
+        </tr>
+        <tr>
+          <td>05</td>
+          <td>Mar</td>
+          <td>Gold Crosses $3,000/oz for the First Time Ever</td>
+          <td class="pos">+₹24,500</td>
+        </tr>
+        <tr>
+          <td>06</td>
+          <td>Mar</td>
+          <td>Nifty Extends Correction as FII Selling Continues</td>
+          <td class="neg">−₹12,500</td>
+        </tr>
+        <tr>
+          <td>07</td>
+          <td>Apr</td>
+          <td>‘Liberation Day’&nbsp; Trump Announces Sweeping Reciprocal Tariffs</td>
+          <td class="neg">−₹32,250</td>
+        </tr>
+        <tr>
+          <td>08</td>
+          <td>Apr</td>
+          <td>RBI Cuts Repo Rate 25bps to 6.00%</td>
+          <td class="pos">+₹19,750</td>
+        </tr>
+        <tr>
+          <td>09</td>
+          <td>Apr</td>
+          <td>White House Pauses Tariff Escalation for 90 Days</td>
+          <td class="pos">+₹33,750</td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>May</td>
+          <td>India-Pakistan Border Tensions Escalate Sharply</td>
+          <td class="pos">+₹1,750</td>
+        </tr>
+        <tr>
+          <td>11</td>
+          <td>May</td>
+          <td>US and China Reach Trade Truce in Geneva</td>
+          <td class="pos">+₹16,000</td>
+        </tr>
+        <tr>
+          <td>12</td>
+          <td>Jun</td>
+          <td>RBI Cuts Repo Rate 25bps to 5.75%</td>
+          <td class="pos">+₹16,250</td>
+        </tr>
+        <tr>
+          <td>13</td>
+          <td>Jun</td>
+          <td>Middle East Conflict Escalates, Brent Crude Spikes</td>
+          <td class="neg">−₹5,000</td>
+        </tr>
+        <tr>
+          <td>14</td>
+          <td>Jul</td>
+          <td>Tariff Deadline Extended From July 9 to August 1</td>
+          <td class="pos">+₹12,750</td>
+        </tr>
+        <tr>
+          <td>15</td>
+          <td>Jul</td>
+          <td>Trump Announces 25% Tariff on All Indian Goods</td>
+          <td class="neg">−₹15,250</td>
+        </tr>
+        <tr>
+          <td>16</td>
+          <td>Aug</td>
+          <td>RBI Cuts Repo Rate 25bps to 5.50%</td>
+          <td class="pos">+₹17,750</td>
+        </tr>
+        <tr>
+          <td>17</td>
+          <td>Aug</td>
+          <td>US Doubles Tariffs on India to 50% Highest Among US Trade Partners</td>
+          <td class="neg">−₹21,500</td>
+        </tr>
+        <tr>
+          <td>18</td>
+          <td>Sep</td>
+          <td>Fed Cuts Rates for the First Time in 2025</td>
+          <td class="pos">+₹52,000</td>
+        </tr>
+        <tr>
+          <td>19</td>
+          <td>Sep</td>
+          <td>India Rolls Out Major GST Reform, Lowering Cost of Daily Goods</td>
+          <td class="pos">+₹27,000</td>
+        </tr>
+        <tr>
+          <td>20</td>
+          <td>Oct</td>
+          <td>RBI Holds Rate at 5.50%, Upgrades GDP Growth to 6.8%</td>
+          <td class="pos">+₹15,750</td>
+        </tr>
+        <tr>
+          <td>21</td>
+          <td>Oct</td>
+          <td>Fed Cuts Rates Again, to 3.75–4.00%</td>
+          <td class="pos">+₹35,750</td>
+        </tr>
+        <tr>
+          <td>22</td>
+          <td>Nov</td>
+          <td>Delayed Data From Government Shutdown Weighs on Markets</td>
+          <td class="neg">−₹3,000</td>
+        </tr>
+        <tr>
+          <td>23</td>
+          <td>Nov</td>
+          <td>Diwali Samvat 2082 Muhurat Trading Rally</td>
+          <td class="pos">+₹23,000</td>
+        </tr>
+        <tr>
+          <td>24</td>
+          <td>Dec</td>
+          <td>Fed Cuts Rates a Third Consecutive Time, to 3.50–3.75%</td>
+          <td class="pos">+₹46,750</td>
+        </tr>
+        <tr>
+          <td>25</td>
+          <td>Dec</td>
+          <td>Gold Closes the Year Near Its 2025 Peak of $4,550/oz</td>
+          <td class="pos">+₹28,750</td>
+        </tr>
+    </tbody>
+  </table>
+
+  <div class="footer-note">News Impact Analysis · Project 2 · Simulated ₹50,00,000 reference basket, Jan–Dec 2025 · 25 events, each analysed independently: assumption formed before the numbers, actual change measured against the fixed reference basket, then explained .</div>
+
+</div><!-- /doc-body -->
+</div><!-- /doc-wrap -->
+
+
+
+
+
+
+
+
+
+
+</body></html>
